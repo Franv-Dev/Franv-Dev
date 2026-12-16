@@ -1,92 +1,90 @@
-<p align="center">
-  <img width="20%" src="https://img.icons8.com/ios-filled/96/000000/programming.png" alt="Programming Icon"/>
-</p>
+<img src="./assets/header-en.svg" width="100%" alt="Hi, I&#x27;m Franco Villarroel, Full Stack Developer" />
 
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="80%">
-</p>
+I build web and mobile apps. Right now I'm interning at **Cosmos IA**, a multi-AI platform, and I work with clients at **impulsarStudio**, a studio I co-founded.
 
-<h1 align="center"><b>Hi, I'm Villarroel Franco</b> <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h1>
+**I'm looking for a junior full stack or frontend role.**
 
-<p align="center">
-  <a href="https://github.com/DenverCoder1/readme-typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1000&color=00F7F7&center=true&vCenter=true&width=700&lines=3er+Year+Software+Development+Student;Learning+Python,+Web+Dev+and+Flask;Always+curious+to+learn+new+technologies;Growing+day+by+day+as+a+developer">
-  </a>
-</p>
+<p align="center"><a href="#projects"><img src="./assets/btn-projects-en.svg" width="30%" alt="See my projects" /></a> <a href="https://www.linkedin.com/in/frandev26"><img src="./assets/btn-linkedin-en.svg" width="30%" alt="LinkedIn" /></a> <a href="mailto:villarroelfranco02@gmail.com"><img src="./assets/btn-email-en.svg" width="30%" alt="Email me" /></a></p>
 
----
+<details>
+<summary><b>A bit more about me</b></summary>
+<ul>
+<li>I finished my Software Development studies (degree pending).</li>
+<li>Before software, I earned a construction technician title (Maestro Mayor de Obras).</li>
+<li>I also diagnose and repair PCs and notebooks.</li>
+</ul>
+</details>
 
-## 🧠 About Me
+## Experience
 
-- 🎓 I'm currently in my 3er year of Software Development.
-- 💻 Focused on improving my **backend development** skills with Python and Flask.
-- 🤝 I enjoy working in teams, sharing ideas, and learning from others.
-- 🚀 I'm proactive, self-taught, and always looking for new challenges.
-- 🌱 I learn by building and experimenting with real-world projects.
+### Full Stack Developer Intern · Cosmos IA
+*September 2026 - present · multi-AI platform for web and mobile*
 
----
+- Resolved 35+ tickets, from new features to bug fixes, with React, TypeScript and React Native (Expo).
+- Backend work with Supabase Edge Functions and SQL migrations.
+- AI features such as model fallback, response checks and voice dictation.
+- QA: exploratory testing, accessibility (WCAG) and automated tests with Vitest and Jest.
 
-## 💻 Tech Stack <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif" width="25">
+### Co-founder and Developer · impulsarStudio
+*2025 - present*
 
-### 🌐 Frontend
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+- Websites for small businesses, from requirements and design to delivery and support.
+- Demo sites for a car dealership, a dental clinic and restaurant menus.
+- Social media marketing as one of the studio's services.
 
-### 🧠 Backend & Database
-![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
+### Frontend Developer Intern · RTS Red de Salud Tecnológica
+*2024*
 
-### 🧰 Tools
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VSCode-007ACC?style=for-the-badge&logo=visual%20studio%20code&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Notion](https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white)
+- Built and fixed interfaces with TypeScript, React and Next.js.
+- Responsive, mobile-first views.
+- Refactored components for readability and performance.
+- Agile teamwork (Scrum) with Jira.
 
----
+### Independent Hardware and Software Technician
+*2022 - present*
 
-## 📌 Projects I'm Working On
+- Diagnosis, repair and maintenance of PCs and notebooks.
 
-- 🧘‍♀️ [**Metanoia Holistic**](https://holistcyoga.netlify.app) — Yoga site made with HTML and CSS.
-- 🧪 Building simple APIs using Python and Flask.
-- 🗃️ Practicing SQL queries and database design using MySQL Workbench.
-- 🧠 Creating basic Notion templates for academic and personal organization.
+## Projects
 
----
+### MiFactura
+*Team of two · private repository*
 
-## 📫 Contact Me
+Helps households in Mendoza understand why their electricity, gas or water bill changed, and which regulation backs each charge. 220+ automated tests.
 
-- 📧 Email: **villarroelfranco02@gmail.com**  
-- 💼 LinkedIn: *Coming soon*
+- **My part:** reading photos and scanned PDFs with local OCR (Tesseract), the Windows desktop build, the breakdown charts, mobile layouts and tests.
+- **Stack:** Python, Flask, SQLAlchemy, SQLite, MySQL, pytest.
 
----
+### AsisTO
+*Team of four · final internship project at IES 9-023*
 
-## 📊 GitHub Stats:
+Web app for occupational therapy centers: patients, therapy goals, sessions, calendar and reports.
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Franv-Dev&show_icons=true&theme=tokyonight" alt="GitHub stats" />
-</p>
+- **My part:** the move to NestJS microservices: service contract, authentication service, API gateway (REST, GraphQL, Swagger), Docker and tests.
+- **Stack:** React, Flask, MySQL, NestJS, MongoDB, Docker, Vitest.
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Franv-Dev&theme=dark&hide_border=false" alt="GitHub streak" />
-</p>
+### IMPULSAR
+*Team project*
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Franv-Dev&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact" alt="Top languages" />
-</p>
+Platform where local ventures publish their products, services and events, and take bookings.
 
----
+- **My part (web):** faster catalog, home and messages; security hardening; accessibility audit; booking screens.
+- **Stack:** Python, Flask, SQLAlchemy, MySQL, JWT.
 
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="60%">
-</p>
+### Websites
+- [**impulsarStudio**](https://github.com/Franv-Dev/ImpulsarStudio): studio website and demos. HTML, CSS, JavaScript.
+- [**Metanoia Holistic**](https://holistcyoga.netlify.app): responsive site for a yoga and pilates space (freelance, 2025). HTML, CSS, JavaScript.
 
-<p align="center">
-  <b>Thanks for visiting my profile!</b><br>
-  <i>Feel free to reach out or explore my projects 👨‍💻</i>
-</p>
+## Skills
 
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="60%">
-</p>
+- **Frontend and mobile:** TypeScript, JavaScript, React, React Native, Expo, Next.js, Tailwind CSS, HTML, CSS
+- **Backend and data:** Node.js, NestJS, Python, Flask, Supabase, REST, GraphQL, JWT, PostgreSQL, MySQL, SQLite, MongoDB
+- **Testing and tools:** Vitest, Jest, pytest, Git, GitHub, Docker, Jira, Scrum
+- **Also:** Java (academic level), UML, requirements engineering, Canva
+
+## Education
+
+- **Software Development**, IES 9-023. Coursework completed, degree pending.
+- **Maestro Mayor de Obras** (construction technician), school 4-111 Ing. Pablo Nogués.
+- **Courses:** JavaScript and Java for backend (Casa del Futuro, UTN), Robotics and Home Automation, Digital Marketing.
+- **Languages:** Spanish (native), technical English (improving).
