@@ -69,7 +69,8 @@ Web app for occupational therapy centers: patients, therapy goals, sessions, cal
 Platform where local ventures publish their products, services and events, and take bookings.
 
 - **My part (back end and front end):** faster catalog, home and messages; security hardening; accessibility and responsive audit; booking screens.
-- **Stack:** Python, Flask, SQLAlchemy, MySQL, JWT, HTML, CSS, JavaScript.
+- **Mobile:** I also collaborated on the mobile app (React Native, Expo).
+- **Stack:** Python, Flask, SQLAlchemy, MySQL, JWT, HTML, CSS, JavaScript, React Native, Expo.
 
 ### Websites
 - [**impulsarStudio**](https://github.com/Franv-Dev/ImpulsarStudio): studio website and demos. HTML, CSS, JavaScript.
